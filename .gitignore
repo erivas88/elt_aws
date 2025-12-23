@@ -1,0 +1,5 @@
+*.sql
+*.json
+/vendor
+/node_modules
+.env
